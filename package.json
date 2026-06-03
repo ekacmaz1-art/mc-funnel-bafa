@@ -1,0 +1,12 @@
+{
+  "name": "mc-funnel",
+  "version": "1.0.0",
+  "description": "VSL Sales Funnel for Marketing Connect UG",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 3000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

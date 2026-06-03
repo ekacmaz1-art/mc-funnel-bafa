@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Connect | Staatlich Geförderte Creative-Beratung</title>
+    <meta name="description" content="Analyse, Positionierung & Skript-Strategie für deine nächsten 20 Gewinner-Ad-Creatives. Staatlich gefördert durch die BAFA (bis zu 50% Erstattung).">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://marketing-connect.de/">
+    <meta property="og:title" content="Marketing Connect | Staatlich Geförderte Creative-Beratung">
+    <meta property="og:description" content="Analyse, Positionierung & Skript-Strategie für deine nächsten 20 Gewinner-Ad-Creatives. Staatlich gefördert durch die BAFA (bis zu 50% Erstattung).">
+    <meta property="og:image" content="https://dulcet-axolotl-3e7282.netlify.app/vsl_thumbnail.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://marketing-connect.de/">
+    <meta property="twitter:title" content="Marketing Connect | Staatlich Geförderte Creative-Beratung">
+    <meta property="twitter:description" content="Analyse, Positionierung & Skript-Strategie für deine nächsten 20 Gewinner-Ad-Creatives. Staatlich gefördert durch die BAFA (bis zu 50% Erstattung).">
+    <meta property="twitter:image" content="https://dulcet-axolotl-3e7282.netlify.app/vsl_thumbnail.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css?v=10">
+    <!-- Calendly Widget Script -->
+    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" defer></script>
+</head>
+<body>
+
+    <!-- Header / Top Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Marketing Connect" class="logo-img">
+            </a>
+            <div class="subvention-badge">
+                <span class="pulse-dot"></span>
+                ⚡️ Bis zu 80% BAFA-gefördert
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero & VSL Section -->
+    <section class="hero-section">
+        <div class="container hero-container">
+            <span class="kicker">Schritt 1: Kostenlose Video-Anleitung anschauen</span>
+            
+            <h1 class="main-headline">
+                Analyse, Positionierung & Skript-Strategie: Die Konzeption für deine nächsten <span class="highlight-green">20 Gewinner-Ad-Creatives</span>
+            </h1>
+            
+            <p class="subheadline">
+                Dieses kurze Video zeigt dir das System hinter deiner geförderten Skript- und Creative-Strategie.
+            </p>
+
+            <div class="video-wrapper">
+                <!-- Real HTML5 Video -->
+                <video id="mainVideo" class="main-video-element" preload="none" playsinline>
+                    <source src="vsl.mp4" type="video/mp4">
+                    Dein Browser unterstützt das Video-Tag nicht.
+                </video>
+
+                <!-- Custom Overlay / Placeholder -->
+                <div class="video-placeholder" id="videoPlaceholder">
+                    <img src="vsl_thumbnail.png?v=2" alt="VSL Video Background" class="video-bg-img">
+                    <div class="video-overlay">
+                        <div class="play-button-outer">
+                            <div class="play-button-inner">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="video-control-bar">
+                            <span class="time-elapsed">00:00</span>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill"></div>
+                            </div>
+                            <span class="time-total">14:52</span>
+                            <i class="fa-solid fa-volume-high"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA Button -->
+            <div class="cta-wrapper">
+                <button class="cta-button pulse-effect" onclick="openBookingModal()">
+                    <span class="btn-text">Jetzt kostenfreie Potenzialanalyse buchen</span>
+                    <span class="btn-subtext">Dauer: 15 Minuten • Unverbindlich • 100% gefördertes Gespräch</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Worked With / Portfolio Section -->
+    <section class="worked-with-section">
+        <div class="container worked-with-container">
+            <div class="section-header">
+                <span class="section-kicker">Cases &amp; Partner</span>
+                <h2 class="section-title">Ergebnisse, die für sich sprechen</h2>
+                <p class="section-desc">
+                    Wir haben bereits für unzählige Marktführer hochkonvertierende Ad-Creatives konzipiert. Klicke auf die Profile, um die Strategien und gedrehten Videos anzusehen.
+                </p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Client 1: Parknotruf (Brand) -->
+                <div class="portfolio-card" onclick="openPortfolioVideo('Parknotruf')">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-image-container">
+                            <img src="images/parknotruf.svg" class="client-avatar logo-avatar" alt="Parknotruf">
+                        </div>
+                        <div class="play-badge-corner"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="client-info">
+                        <h4>Parknotruf</h4>
+                        <span>App &amp; Performance Ads</span>
+                        <div class="play-link-text"><i class="fa-solid fa-circle-play"></i> Video abspielen</div>
+                    </div>
+                </div>
+
+                <!-- Client 2: Daniel Schön (Mensch) -->
+                <div class="portfolio-card" onclick="openPortfolioVideo('Daniel Schön')">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-image-container">
+                            <img src="images/daniel.png" class="client-avatar" alt="Daniel Schön">
+                        </div>
+                        <div class="play-badge-corner"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="client-info">
+                        <h4>Daniel Schön</h4>
+                        <span>Performance Marketer - Leadgen</span>
+                        <div class="play-link-text"><i class="fa-solid fa-circle-play"></i> Video abspielen</div>
+                    </div>
+                </div>
+
+                <!-- Client 3: MSC (Brand) -->
+                <div class="portfolio-card" onclick="openPortfolioVideo('MSC')">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-image-container">
+                            <img src="images/msc-logo-hochformat-erweitert.png?v=3" class="client-avatar logo-avatar" alt="MSC">
+                        </div>
+                        <div class="play-badge-corner"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="client-info">
+                        <h4>MSC</h4>
+                        <span>UGC &amp; Performance Ads</span>
+                        <div class="play-link-text"><i class="fa-solid fa-circle-play"></i> Video abspielen</div>
+                    </div>
+                </div>
+
+                <!-- Client 4: Kader Ekici (Mensch) -->
+                <div class="portfolio-card" onclick="openPortfolioVideo('Kader Ekici')">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-image-container">
+                            <img src="images/kader.jpg" class="client-avatar" alt="Kader Ekici">
+                        </div>
+                        <div class="play-badge-corner"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="client-info">
+                        <h4>Kader Ekici</h4>
+                        <span>CEO &quot;EKICI CONSULTING&quot;</span>
+                        <div class="play-link-text"><i class="fa-solid fa-circle-play"></i> Video abspielen</div>
+                    </div>
+                </div>
+
+                <!-- Client 5: Etmanus (Brand) -->
+                <div class="portfolio-card" onclick="openPortfolioVideo('Etmanus')">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-image-container">
+                            <img src="images/etmanus.png" class="client-avatar logo-avatar" alt="Etmanus">
+                        </div>
+                        <div class="play-badge-corner"><i class="fa-solid fa-play"></i></div>
+                    </div>
+                    <div class="client-info">
+                        <h4>Etmanus</h4>
+                        <span>Brand Strategy &amp; Social Ads</span>
+                        <div class="play-link-text"><i class="fa-solid fa-circle-play"></i> Video abspielen</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAFA-Hebel Calculator Section -->
+    <section class="bafa-section">
+        <div class="container bafa-container">
+            <div class="section-header">
+                <span class="section-kicker">Der staatliche Hebel</span>
+                <h2 class="section-title">Wie greift die <br class="mobile-br">BAFA-Förderung ein?</h2>
+                <p class="section-desc">
+                    Da wir als qualifiziertes Beratungsunternehmen registriert sind, erstattet der Staat bis zu 80% der Beratungskosten (Ist-Analyse, Positionierung, Creative-Konzepte und Skript-Entwicklung) direkt auf dein Geschäftskonto. Wir begleiten dich durch den gesamten Ablauf.
+                </p>
+            </div>
+
+            <!-- Interaktive Auswahl -->
+            <div class="calculator-toggles">
+                <span class="toggle-label">Wähle deinen Unternehmenssitz:</span>
+                <div class="toggle-buttons">
+                    <button class="toggle-btn active" id="btnWest" onclick="setBafaRate(50)">
+                        Westdeutschland & Berlin <span class="rate-badge">50% Förderung</span>
+                    </button>
+                    <button class="toggle-btn" id="btnEast" onclick="setBafaRate(80)">
+                        Ostdeutschland, Lüneburg & Trier <span class="rate-badge">80% Förderung</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Preis-Kalkulator Grid -->
+            <div class="bafa-calc-grid">
+                <div class="calc-card">
+                    <h3>BAFA-Förderungsrechner</h3>
+                    
+                    <!-- Schieberegler / Range Slider -->
+                    <div class="range-container">
+                        <div class="slider-header">
+                            <span>Budget (Netto):</span>
+                            <span class="slider-value" id="sliderValDisplay">3.500&nbsp;€</span>
+                        </div>
+                        <input type="range" min="500" max="3500" step="100" value="3500" class="bafa-slider" id="bafaSlider" oninput="updateBafaCalculator()">
+                    </div>
+
+                    <div class="calc-table">
+                        <div class="calc-row">
+                            <div class="row-label">
+                                <strong>Strategische Beratung</strong>
+                                <span class="row-sub">Beratungsleistungen zur Optimierung des Marketings</span>
+                            </div>
+                            <div class="row-val" id="calcBeratungVal">3.500,00&nbsp;€</div>
+                        </div>
+                        <div class="calc-row refund-row">
+                            <div class="row-label">
+                                <strong>Staatlicher BAFA-Zuschuss (Erstattung)</strong>
+                                <span class="row-sub">Zuschuss auf deine Beratungskosten</span>
+                            </div>
+                            <div class="row-val text-green" id="bafaRefundVal">-&nbsp;1.750,00&nbsp;€</div>
+                        </div>
+                        <div class="calc-row effective-row">
+                            <div class="row-label">
+                                <strong>Dein effektiver Eigenanteil (Netto)</strong>
+                                <span class="row-sub">Kosten für dich nach Abzug des Zuschusses</span>
+                            </div>
+                            <div class="row-val text-green" id="bafaEffectiveVal">1.750,00&nbsp;€</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calc-info">
+                    <div class="info-box">
+                        <i class="fa-solid fa-circle-info info-icon"></i>
+                        <h4>Was wird im Rahmen der Beratung gemacht?</h4>
+                        <ul class="scope-list">
+                            <li>
+                                <i class="fa-solid fa-angle-right text-green"></i>
+                                <span><strong>Ist-Analyse &amp; Bestandsaufnahme:</strong> Auswertung deiner bestehenden Social-Media-Kanäle, Angles und Zielgruppen-Targeting.</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-angle-right text-green"></i>
+                                <span><strong>Positionierung & Nische:</strong> Entwicklung eines klaren Experten-Status zur Erhöhung der Vertrauenswürdigkeit.</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-angle-right text-green"></i>
+                                <span><strong>Creative- & Skript-Konzeption:</strong> Ausarbeitung von 20 individuellen Hooks, Storyboards und Skripten.</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-angle-right text-green"></i>
+                                <span><strong>Feedback-Schleife (Systemaufbau):</strong> Etablierung eines Prozesses zur Variablenisolierung deiner Gewinner-Ads.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="calc-features">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-circle-check text-green"></i>
+                            <span>BAFA-Antragsservice inklusive (wir übernehmen den kompletten Papierkram)</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-circle-check text-green"></i>
+                            <span>100% rechtskonforme & offiziell registrierte Beratung</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA Button under Calculator -->
+            <div class="cta-wrapper" style="margin-top: 48px;">
+                <button class="cta-button pulse-effect" onclick="openBookingModal()">
+                    <span class="btn-text">Jetzt kostenfreie Potenzialanalyse buchen</span>
+                    <span class="btn-subtext">Dauer: 15 Minuten • Unverbindlich • 100% gefördertes Gespräch</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology / System Section -->
+    <section class="method-section">
+        <div class="container method-container">
+            <div class="section-header">
+                <span class="section-kicker">Das System hinter dem Erfolg</span>
+                <h2 class="section-title">Wiederholbare Feedback-Schleife</h2>
+                <p class="section-desc">
+                    Der Grund, warum du deinen Kalender bisher nicht jede Woche verlässlich mit qualifizierten Calls füllen konntest, liegt nicht am Testen selbst. Sondern an der Art, wie du testest.
+                </p>
+            </div>
+
+            <!-- Comparison Table: Dynamic Side-by-Side -->
+            <div class="comparison-grid">
+                <!-- Our Way -->
+                <div class="comp-card ours">
+                    <div class="comp-header">
+                        <i class="fa-solid fa-arrows-spin comp-icon"></i>
+                        <h3>Die Feedback-Schleife (Unser System)</h3>
+                    </div>
+                    <ul class="comp-list">
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>20 Skript-Konzepte</strong>
+                                <span>Wir konzipieren und skripten 20 unterschiedliche Blickwinkel (Angles) für dein Angebot.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Variablen isolieren</strong>
+                                <span>Wir finden nicht nur heraus, DASS ein Video funktioniert, sondern genau WARUM (Hook, Skript-Aufbau, Creator).</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Blaupause erstellen</strong>
+                                <span>Der Gewinner-Blickwinkel wird extrahiert und bildet die exakte Vorlage für alle Folgemuster.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Lottoschein mit Gewinnerzahlen</strong>
+                                <span>Du spielst immer noch das Werbe-Spiel, aber du hast dieses Mal bereits die Gewinnzahlen in der Hand.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Old Way -->
+                <div class="comp-card old-way">
+                    <div class="comp-header">
+                        <i class="fa-solid fa-circle-xmark comp-icon"></i>
+                        <h3>Die herkömmlichen Methoden</h3>
+                    </div>
+                    <ul class="comp-list">
+                        <li>
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div>
+                                <strong>Blindes Testen</strong>
+                                <span>Unzählige Angles und Variationen werden ohne strukturierten Testplan geschaltet.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div>
+                                <strong>Keine Analyse des „Warum“</strong>
+                                <span>Die Kennzahlen verraten nur, ob eine Anzeige performt, nicht aber, warum.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div>
+                                <strong>Kreative Erschöpfung (Ad Fatigue)</strong>
+                                <span>Erfolgreiche Creatives verlieren an Kraft, und du musst ständig neue Ideen erfinden.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <div>
+                                <strong>Verbranntes Budget</strong>
+                                <span>Fortlaufende Testkosten, obwohl die Gewinnerformel direkt zum Greifen nah war.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Footer Section -->
+    <section class="cta-footer-section">
+        <div class="container cta-footer-container">
+            <h2>Bereit für dein Gewinner-System?</h2>
+            <p>
+                Lass uns in einem 15-minütigen Gespräch analysieren, wie wir das System für dein Angebot aufsetzen – staatlich gefördert.
+            </p>
+            <button class="cta-button pulse-effect" onclick="openBookingModal()">
+                <span class="btn-text">Jetzt unverbindliches Gespräch buchen</span>
+                <span class="btn-subtext">Prüfe direkt deinen Förderanspruch</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Marketing Connect UG (haftungsbeschränkt). Alle Rechte vorbehalten.</p>
+            <div class="footer-links">
+                <a href="https://marketing-connect.de/impressum" target="_blank" rel="noopener">Impressum</a>
+                <a href="https://marketing-connect.de/datenschutz" target="_blank" rel="noopener">Datenschutzerklärung</a>
+                <a href="https://marketing-connect.de/agb" target="_blank" rel="noopener">AGB</a>
+            </div>
+            <p class="bafa-disclaimer">
+                Hinweis: Die Vergabe von Fördermitteln erfolgt auf Grundlage der Richtlinien des Bundesamtes für Wirtschaft und Ausfuhrkontrolle (BAFA). Die Bewilligung ist von den individuellen Voraussetzungen des antragstellenden Unternehmens abhängig.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Interactive Booking Modal (Simulated Calendly) -->
+    <div class="modal-backdrop" id="bookingModal">
+        <div class="modal-content">
+            <button class="close-modal-btn" onclick="closeBookingModal()">&times;</button>
+            <div class="modal-header-info">
+                <span class="step-kicker-modal" style="display: block; color: var(--accent); font-family: var(--font-heading); font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 8px;">Schritt 2: Termin für Erstgespräch wählen</span>
+                <h3>Potenzialanalyse & Förderprüfung</h3>
+                <p>Wähle einen passenden Termin für dein kostenloses Erstgespräch.</p>
+            </div>
+            <div class="modal-body-content" style="min-height: 660px; position: relative;">
+                <!-- Calendly inline widget begin -->
+                <div class="calendly-inline-widget" data-url="https://calendly.com/marketing-connect-info/30min?hide_landing_page_details=1&hide_gdpr_banner=1&background_color=0f111a&text_color=ffffff&primary_color=22e783" style="min-width:320px;height:660px;position:relative;z-index:1;">
+                    <!-- Loading Spinner (visually layered behind iframe) -->
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: -1;">
+                        <i class="fa-solid fa-spinner fa-spin" style="font-size: 36px; color: var(--accent); margin-bottom: 15px;"></i>
+                        <p style="color: var(--text-secondary); font-size: 14px;">Kalender wird geladen...</p>
+                    </div>
+                </div>
+                <!-- Calendly inline widget end -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Portfolio Video Lightbox Modal -->
+    <div class="modal-backdrop" id="portfolioVideoModal">
+        <div class="modal-content video-modal-content">
+            <button class="close-modal-btn" onclick="closePortfolioVideo()">&times;</button>
+            <div class="modal-header-info" style="margin-bottom: 12px;">
+                <h3 id="portfolioVideoTitle">Ad Creative Case Study</h3>
+                <p id="portfolioVideoSubtitle" style="font-size: 14px; color: var(--text-secondary); margin-top: 6px; max-width: 520px; margin-left: auto; margin-right: auto; line-height: 1.5; font-weight: 400;"></p>
+            </div>
+            
+            <div class="modal-slider-wrapper">
+                <button class="slide-nav-btn prev-btn" id="modalPrevBtn" onclick="prevModalVideo()">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                
+                <div class="portfolio-video-container">
+                    <video id="portfolioVideoPlayer" src="" preload="none" controls playsinline disablePictureInPicture controlsList="nofullscreen"></video>
+                </div>
+                
+                <button class="slide-nav-btn next-btn" id="modalNextBtn" onclick="nextModalVideo()">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="video-indicator-container" id="videoIndicatorContainer">
+                <!-- Dynamically populated via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Exit-Intent Popup Modal -->
+    <div class="modal-backdrop" id="exitIntentModal">
+        <div class="modal-content exit-modal-content">
+            <button class="close-modal-btn" onclick="closeExitIntentModal()">&times;</button>
+            <div class="modal-header-info" style="margin-bottom: 20px; text-align: center;">
+                <div class="gift-icon-container">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <h3 style="font-size: 24px; margin-bottom: 8px;">Warte kurz!</h3>
+                <p style="color: #ffffff; font-size: 15px;">Sichere dir deine Strategie für Gewinner-Ads.</p>
+            </div>
+            
+            <div class="exit-modal-body" style="text-align: center;">
+                <div class="bafa-badge-mini">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Bis zu 80% staatliche Förderung möglich</span>
+                </div>
+                
+                <ul class="criteria-list">
+                    <li><i class="fa-solid fa-check"></i> Leadpreise senken</li>
+                    <li><i class="fa-solid fa-check"></i> Bekanntheit steigern</li>
+                    <li><i class="fa-solid fa-check"></i> 20 fertige Ad-Skripte</li>
+                </ul>
+
+                <p class="exit-cta-desc">
+                    Prüfe in 15 Minuten kostenlos deine Hebel.
+                </p>
+                
+                <div class="cta-wrapper" style="margin-top: 20px;">
+                    <button class="cta-button pulse-effect" onclick="triggerExitCta()" style="width: 100%; max-width: 100%; padding: 18px 48px;">
+                        <span class="btn-text">Jetzt kostenlos prüfen</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Logic Script -->
+    <script src="app.js?v=1.2"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erfolgreich gebucht! | Marketing Connect</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css?v=4">
+    
+    <style>
+        .danke-section {
+            padding: 80px 0 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: calc(100vh - 180px);
+            text-align: center;
+        }
+        .danke-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .success-checkmark {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: rgba(34, 231, 131, 0.08);
+            border: 2px solid var(--accent);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 38px;
+            margin: 0 auto 30px;
+            box-shadow: 0 0 30px rgba(34, 231, 131, 0.15);
+        }
+        .danke-title {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+            font-family: var(--font-heading);
+        }
+        .danke-subtitle {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+        .prep-card {
+            background-color: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+        .prep-card h4 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-family: var(--font-heading);
+            color: var(--text-primary);
+        }
+        .prep-steps {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .prep-step {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+        .step-num {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background-color: var(--accent);
+            color: #06070b;
+            font-weight: 700;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .step-text strong {
+            display: block;
+            font-size: 14px;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+        .step-text span {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Top Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Marketing Connect" class="logo-img">
+            </a>
+            <div class="subvention-badge">
+                <span class="pulse-dot"></span>
+                ⚡️ Bis zu 80% BAFA-gefördert
+            </div>
+        </div>
+    </header>
+
+    <!-- Danke Section -->
+    <section class="danke-section">
+        <div class="container danke-container">
+            <div class="success-checkmark">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            
+            <span class="step-kicker-danke" style="display: inline-block; color: var(--accent); font-family: var(--font-heading); font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 12px;">Schritt 3: Optimal vorbereiten</span>
+            <h1 class="danke-title">Erfolgreich eingetragen!</h1>
+            <p class="danke-subtitle">
+                Vielen Dank! Dein Termin für die kostenlose Potenzialanalyse &amp; Förderprüfung wurde erfolgreich gebucht. Wir freuen uns auf unser Gespräch!
+            </p>
+            
+            <div class="prep-card">
+                <h4>So bereitest du dich optimal vor:</h4>
+                <ul class="prep-steps">
+                    <li class="prep-step">
+                        <div class="step-num">1</div>
+                        <div class="step-text">
+                            <strong>E-Mail &amp; Kalendereinladung prüfen</strong>
+                            <span>Du erhältst in wenigen Minuten eine Bestätigung von Calendly per E-Mail. Klicke dort auf „Annehmen“, damit das Meeting fest in deinem Kalender eingetragen ist.</span>
+                        </div>
+                    </li>
+                    <li class="prep-step">
+                        <div class="step-num">2</div>
+                        <div class="step-text">
+                            <strong>Website &amp; Ad Manager bereitlegen</strong>
+                            <span>Halte für unser Gespräch deine aktuelle Website-URL und, falls vorhanden, Einblicke in deine Social-Media-Statistiken bereit. So können wir direkt in die Tiefenanalyse einsteigen.</span>
+                        </div>
+                    </li>
+                    <li class="prep-step">
+                        <div class="step-num">3</div>
+                        <div class="step-text">
+                            <strong>Pünktlichkeit &amp; Fokus</strong>
+                            <span>Wir nehmen uns 15 Minuten exklusiv Zeit für dich. Wähle dich bitte pünktlich über den Google Meet Link in der Einladung ein oder halte dein Handy bereit.</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="cta-wrapper" style="margin-top: 30px;">
+                <a href="index.html" class="cta-button" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center; width: auto; padding: 16px 40px;">
+                    <span class="btn-text">Zurück zur Startseite</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Marketing Connect UG (haftungsbeschränkt). Alle Rechte vorbehalten.</p>
+            <div class="footer-links">
+                <a href="https://marketing-connect.de/impressum" target="_blank" rel="noopener">Impressum</a>
+                <a href="https://marketing-connect.de/datenschutz" target="_blank" rel="noopener">Datenschutzerklärung</a>
+                <a href="https://marketing-connect.de/agb" target="_blank" rel="noopener">AGB</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
